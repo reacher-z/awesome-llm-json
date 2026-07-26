@@ -11,7 +11,7 @@ This awesome list is dedicated to resources for using Large Language Models (LLM
 * [Blog Articles](#blog-articles)
 * [Videos](#videos) 
 * [Jupyter Notebooks](#jupyter-notebooks)
-* [Leaderboards](#leaderboards)
+* [Benchmarks and Leaderboards](#benchmarks-and-leaderboards)
   
 ## Terminology  
   
@@ -164,8 +164,10 @@ Below is a list of hosted API models that support multiple parallel function cal
 
 [Function Calling with Mistral Models](https://colab.research.google.com/github/mistralai/cookbook/blob/main/function_calling.ipynb) demonstrates connecting Mistral models with external tools through a simple example involving a payment transactions dataframe.
 
-[chatgpt-structured-data](https://github.com/minimaxir/chatgpt-structured-data) by [Max Woolf](https://twitter.com/minimaxir) provides demos showcasing ChatGPT's function calling and structured data support, covering various use cases and schemas.## Leaderboards
+[chatgpt-structured-data](https://github.com/minimaxir/chatgpt-structured-data) by [Max Woolf](https://twitter.com/minimaxir) provides demos showcasing ChatGPT's function calling and structured data support, covering various use cases and schemas.
 
-## Leaderboards
+## Benchmarks and Leaderboards
+
+[StructEval](https://github.com/TIGER-AI-Lab/StructEval) ([TMLR paper](https://openreview.net/forum?id=buDwV7LUA7)) evaluates LLM generation and conversion across 2,035 examples and 18 text and visual structured-output formats, including JSON, XML, YAML, CSV, and TOML.
 
 [Berkeley Function-Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html) is an evaluation framework for LLMs' function-calling capabilities including over 2k question-function-answer pairs across languages like Python, Java, JavaScript, SQL, and REST API, focusing on simple, multiple, and parallel function calls, as well as function relevance detection.
