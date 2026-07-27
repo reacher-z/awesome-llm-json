@@ -169,3 +169,5 @@ Below is a list of hosted API models that support multiple parallel function cal
 ## Leaderboards
 
 [Berkeley Function-Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html) is an evaluation framework for LLMs' function-calling capabilities including over 2k question-function-answer pairs across languages like Python, Java, JavaScript, SQL, and REST API, focusing on simple, multiple, and parallel function calls, as well as function relevance detection.
+
+[StructEval](https://structeval.github.io/) is a benchmark and public leaderboard for structured-output generation and conversion across JSON, YAML, CSV, XML, HTML, React, SVG, and other formats, evaluated with syntax, structural, and visual checks.
